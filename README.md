@@ -96,7 +96,9 @@ Improve error handling and logging.
 Author
 
 Developed as a beginner-friendly Python AI chatbot project.
-
+Author:
+M.Selva Ganesh
+https://github.com/selvaganesh7707-ms/project1-chatbot
 
 License
 
