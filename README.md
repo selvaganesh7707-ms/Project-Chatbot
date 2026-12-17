@@ -98,7 +98,7 @@ Author
 Developed as a beginner-friendly Python AI chatbot project.
 Author:
 M.Selva Ganesh
-https://github.com/selvaganesh7707-ms/project1-chatbot
+https://github.com/selvaganesh7707-ms/Project-Chatbot
 
 License
 
